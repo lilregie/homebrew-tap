@@ -61,11 +61,11 @@ cask "lilregie-cli" do
     end
   end
 
-  version "0.15.1"
+  version "0.16.0"
 
   on_macos do
     on_arm do
-      sha256 "5cbb0327bcf97638611ab15ab54662c2ae3ce8a92af93357b8e09cd3a2378008"
+      sha256 "94b6a120260bb369b3c1eac2341368184a3864ba2f7c4ec2c52366e08b8719d1"
       url "#{GitHubHelper.release_asset_url("#{version}", "lilregie-cli_#{version}_darwin_arm64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -74,7 +74,7 @@ cask "lilregie-cli" do
         ]
     end
     on_intel do
-      sha256 "10ac94d4728d43660b0009283f5179550927570c5b16b3e4b0d5427bf4bf149a"
+      sha256 "b847adf054f01cd067be27459df84df7196ef4a09106eb695803e0e9eb9e688d"
       url "#{GitHubHelper.release_asset_url("#{version}", "lilregie-cli_#{version}_darwin_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -85,7 +85,7 @@ cask "lilregie-cli" do
   end
   on_linux do
     on_arm do
-      sha256 "590459aac6c708743d161363e4c9aa3554856f61a5d07bf3d94d4520e0bed769"
+      sha256 "4f1dd6fc08ae7d913e0903f4b32e6d7acd9cb725d16af28fbfb115309ea0ca40"
       url "#{GitHubHelper.release_asset_url("#{version}", "lilregie-cli_#{version}_linux_aarch64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
@@ -94,7 +94,7 @@ cask "lilregie-cli" do
         ]
     end
     on_intel do
-      sha256 "90f91a619faec9dd97fd4961c7056fef795ca641e61f63b9b7819a04a0d62040"
+      sha256 "e376845a17c51747193d0f8980f3ba55323d8dbd13c26ceec38c39c8b5caceb7"
       url "#{GitHubHelper.release_asset_url("#{version}", "lilregie-cli_#{version}_linux_x86_64.tar.gz")}",
         header: [
           "Accept: application/octet-stream",
